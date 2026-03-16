@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#0DA4B3</color>
+    <!-- Primary Sky Blue (soft, medical-friendly) -->
+    <color name="sky_blue_50">#E3F2FD</color>
+    <color name="sky_blue_100">#BBDEFB</color>
+    <color name="sky_blue_200">#90CAF9</color>
+    <color name="sky_blue_500">#2196F3</color>      <!-- Primary -->
+    <color name="sky_blue_700">#1976D2</color>      <!-- Primary Variant -->
+    <color name="surface_color">#FFFFFF</color>
+    <color name="primary_color">#6200EE</color>
+    <!-- Secondary (Accent - gentle coral for CTAs) -->
+    <color name="coral_500">#FF6B6B</color>
+
+    <!-- Background & Surface -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_light">#F8FAFF</color>
+    <color name="green_600">#4CAF50</color>
+    <color name="orange_600">#BD7B1A</color>
+    <color name="red_600">#EF1305</color>
+    <color name="background_color">#F5F7FA</color>
+    <color name="yellow_600">#FFEB3B</color>
+    <color name="gray_600">#AFABAB</color>
+    <color name="purple_600">#673AB7</color> <!-- Very light sky tint -->
+</resources>

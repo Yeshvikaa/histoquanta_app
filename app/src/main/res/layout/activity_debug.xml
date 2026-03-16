@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Diagnostic Tool"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_check_config"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Check Configuration"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btn_test_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Test Save"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btn_test_load"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. Test Load"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btn_test_upload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Test Upload"
+        android:layout_marginBottom="16dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#f0f0f0"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/tv_debug_output"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textSize="12sp"
+            android:text="Click buttons above to run tests..."/>
+    </ScrollView>
+
+</LinearLayout>

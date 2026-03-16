@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- For Android 13+ notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- For Android <=28 write to external storage -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Histoquanta"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".ui.DebugActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Histoquanta" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity
+            android:name=".ui.GIT.GitGisitKitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitGisitKi67Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitGisitActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitNetStomachActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitNetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitHer2BActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitHer2SActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitAdenocarcinomaMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GIT.GitMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastKi67Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastPrHvalueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastERHvalueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastHer2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastPrActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastErActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.GuidelineActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.HeadNeck.HeadP16Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.HeadNeck.HeadHer2Activity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.HeadNeck.HeadMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.softtissue.SoftTissueActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.Lungs.LungsherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.Thyroid.ThyroidActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.TermsConditionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.PrivacyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AboutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SelectTissuseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.breast.BreastMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.DashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SearchPatientActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.AddPatientActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SignupDoctorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SubscriptionActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

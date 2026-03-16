@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ui.DashboardActivity">
+
+    <!-- ✅ Top Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/blue"
+        app:title="Hi, Doctor 👋"
+        app:titleTextColor="@android:color/white"
+        app:titleCentered="false" />
+
+    <!-- ✅ Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/buttonCreatePatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create New Patient"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/buttonSearchPatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Search Patient by ID" />
+
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/bottomnav"/>
+</LinearLayout>
